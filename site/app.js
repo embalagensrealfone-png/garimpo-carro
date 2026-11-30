@@ -7,6 +7,11 @@
   const semAcento = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   const dataBR = (iso) => iso.slice(8, 10) + '/' + iso.slice(5, 7);
 
+  // o modelo vem da própria página (<body data-nome=…>): c300.html e tiggo9.html usam este mesmo arquivo
+  const M = document.body.dataset;
+  const NOME = M.nome || 'C 300', NOME_LONGO = M.longo || 'Mercedes C 300', ARQ = M.dados || 'dados.json';
+  const CHAVE = M.chave ? 'gc-' + M.chave + '-' : 'gc-';           // memória do Minas separada por modelo
+  const kmTxt = (c) => (c.zero ? '0 km' : milKm(c.km));
   let D = [], ULT = '';
   const PADRAO = { semLeilao: true, bl: 'todos', ano: [], uf: [], cor: [], banco: [], site: [], nov: [], vend: [], pmin: 0, pmax: 0, kmin: 0, kmax: 0, cid: '', ordem: 'fipe' };
   const LISTAS = ['ano', 'uf', 'cor', 'banco', 'site', 'nov', 'vend'];
@@ -81,7 +86,7 @@
     if (c.capa) {
       const img = $('img', foto);
       img.src = 'img/' + c.id + '.jpg';
-      img.alt = `C 300 ${c.ano} ${c.cor.toLowerCase()}`;
+      img.alt = `${NOME} ${c.ano} ${c.cor.toLowerCase()}`;
     } else { foto.classList.add('sem'); foto.textContent = ''; }
 
     const selos = $('.selos', li);
@@ -93,9 +98,9 @@
     if (!selos.children.length) selos.remove();
 
     const fab = c.fab && c.fab !== String(c.ano) ? `${c.fab}/${c.ano}` : String(c.ano);
-    $('.titulo', li).innerHTML = `C 300 ${fab} · ${esc(c.cor)} <small>banco ${esc(c.banco.toLowerCase())}</small>`;
+    $('.titulo', li).innerHTML = `${NOME} ${fab} · ${esc(c.cor)}` + (c.zero && c.banco === 'Não aparece' ? '' : ` <small>banco ${esc(c.banco.toLowerCase())}</small>`);
     const onde = c.cid ? `${esc(c.cid)}${c.uf && c.uf !== 'Não informado' ? '/' + c.uf : ''}` : (c.uf !== 'Não informado' ? c.uf : 'Cidade não informada');
-    $('.meta', li).innerHTML = [c.km ? `<b>${milKm(c.km)}</b> ${textoKm(c)}` : 'km não informado', onde].join(' · ') + `<span class="desde"> · na lista desde ${dataBR(c.dt)}</span>`;
+    $('.meta', li).innerHTML = [c.zero ? '<b>0 km</b>' + (c.loja ? ` · ${esc(c.loja)}` : '') : c.km ? `<b>${milKm(c.km)}</b> ${textoKm(c)}` : 'km não informado', onde].join(' · ') + `<span class="desde"> · na lista desde ${dataBR(c.dt)}</span>`;
 
     const al = $('.alertas', li);
     // risco primeiro: do lado do comprador
@@ -114,11 +119,11 @@
     else { ca.classList.add(t.k); ca.textContent = t.titulo; }
     // FIPE em cima do preço: quem lê compara os dois números de cara, e o selo fica só com a %
     const fr = $('.fipe-ref', li);
-    if (c.fipe && c.preco) fr.innerHTML = `FIPE ${c.ano} <b>${reais(c.fipe)}</b>`; else fr.remove();
+    if (c.fipe && c.preco) fr.innerHTML = `FIPE ${c.zero ? '0 km' : c.ano} <b>${reais(c.fipe)}</b>`; else fr.remove();
 
     const sites = $('.sites', li);
     const comp = $('.compartilha', li); comp.dataset.id = c.id;
-    comp.setAttribute('aria-label', `Compartilhar a C 300 ${c.ano} ${c.cor.toLowerCase()} de ${c.cid || c.uf}`);
+    comp.setAttribute('aria-label', `Compartilhar a ${NOME} ${c.ano} ${c.cor.toLowerCase()} de ${c.cid || c.uf}`);
     // um botão por site; o mesmo carro repostado no mesmo site vira chips "2", "3", não botões repetidos
     const porSite = new Map();
     c.links.forEach((l) => { if (!porSite.has(l.s)) porSite.set(l.s, []); porSite.get(l.s).push(l.u); });
@@ -144,7 +149,7 @@
     if (c.dif == null) return null;
     // "Na FIPE" só até R$ 1.000 de diferença, pra mais ou pra menos (Carlos, 23/11/2026).
     // Diferença menor que 1% ganha uma casa decimal, senão viraria "0% abaixo".
-    const ref = `FIPE ${c.ano}: ${reais(c.fipe)}`;
+    const ref = `FIPE ${c.zero ? '0 km' : c.ano}: ${reais(c.fipe)}`;
     if (Math.abs(c.preco - c.fipe) <= 1000) return { k: 'na', titulo: 'Na FIPE', curto: 'na FIPE', ref };
     const a = Math.abs(c.dif) * 100;
     const p = a < 0.95 ? a.toFixed(1).replace('.', ',') : Math.round(a);
@@ -324,13 +329,15 @@
   }
 
   function pepitas() {
-    const top = D.filter((c) => c.dif != null && c.dif <= -0.02 && !c.leilao && !c.bl && c.capa && !c.al.some((a) => a.k === 'risco'))
+    // 0 km fica colado na FIPE: a página do modelo diz o corte (data-pepita); a C 300 usa 2% abaixo
+    const corte = M.pepita ? +M.pepita : -0.02;
+    const top = D.filter((c) => c.dif != null && c.dif <= corte && !c.leilao && !c.bl && c.capa && !c.al.some((a) => a.k === 'risco'))
       .sort(ORDENS.fipe).slice(0, 3);
     $('#pepitas').innerHTML = top.map((c) => `
       <li class="pepita-item"><a href="#${c.id}" data-alvo="${c.id}">
         <img src="img/${c.id}.jpg" alt="" width="64" height="48">
-        <span><b>C 300 ${c.ano} · ${esc(c.cor)}</b><small>${c.km ? milKm(c.km) + ' · ' : ''}${esc(c.cid || c.uf)}${c.cid ? '/' + c.uf : ''}</small></span>
-        <span class="pp">${reais(c.preco)}<em class="carimbo abaixo">${Math.round(Math.abs(c.dif) * 100)}% abaixo da FIPE</em></span>
+        <span><b>${NOME} ${c.ano} · ${esc(c.cor)}</b><small>${c.km || c.zero ? kmTxt(c) + ' · ' : ''}${esc(c.cid || c.uf)}${c.cid ? '/' + c.uf : ''}</small></span>
+        <span class="pp">${reais(c.preco)}<em class="carimbo abaixo">${textoLaudo(c).curto}</em></span>
       </a></li>`).join('');
   }
 
@@ -350,7 +357,7 @@
     const url = location.origin + location.pathname + '#carro=' + c.id;
     const tl = textoLaudo(c);
     const laudo = tl ? ` · ${tl.curto}` : '';
-    const texto = `Mercedes C 300 ${c.ano} ${c.cor.toLowerCase()}, ${c.km ? milKm(c.km) + ', ' : ''}${c.cid || c.uf}: ${c.preco ? reais(c.preco) : 'preço não informado'}${laudo}${c.leilao ? ' (passou por leilão)' : ''}`;
+    const texto = `${NOME_LONGO} ${c.ano} ${c.cor.toLowerCase()}, ${c.km || c.zero ? kmTxt(c) + ', ' : ''}${c.cid || c.uf}: ${c.preco ? reais(c.preco) : 'preço não informado'}${laudo}${c.leilao ? ' (passou por leilão)' : ''}`;
     if (navigator.share) {
       try { await navigator.share({ title: 'Garimpo Carro', text: texto, url }); } catch (e) { /* a pessoa fechou o menu */ }
       return;
@@ -366,8 +373,8 @@
   // O limite mora no navegador da pessoa: trocar de navegador "reseta", e tudo bem para o que ele é.
   let MINAS = [];
   const hojeLocal = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
-  const lerMinas = () => { try { return JSON.parse(localStorage.getItem('gc-minas')) || null; } catch (e) { return null; } };
-  const gravarMinas = (v) => { try { localStorage.setItem('gc-minas', JSON.stringify(v)); } catch (e) { /* aba anônima */ } };
+  const lerMinas = () => { try { return JSON.parse(localStorage.getItem(CHAVE + 'minas')) || null; } catch (e) { return null; } };
+  const gravarMinas = (v) => { try { localStorage.setItem(CHAVE + 'minas', JSON.stringify(v)); } catch (e) { /* aba anônima */ } };
   // ── Alerta no WhatsApp: o site é estático, então o pedido vai por mensagem para o nosso número, com a
   //    peneira escrita e um código no fim. O Carlos cadastra com ferramentas/alertas.py, e depois de cada
   //    Minas o mesmo script monta as mensagens de quem tem novidade. ──
@@ -411,7 +418,7 @@
     const av = [$('#alerta-novo').checked && 'novo', $('#alerta-baixou').checked && 'baixou'].filter(Boolean);
     $('#alerta-erro').hidden = !!av.length;
     if (!av.length) return;
-    const linhas = ['Quero receber alerta da C 300 pelo Garimpo Carro:',
+    const linhas = [`Quero receber alerta da ${NOME} pelo Garimpo Carro:`,
       ...resumoPeneira().map(([k, v]) => `• ${k}: ${v}`),
       `• Avisar: ${av.map((a) => (a === 'novo' ? 'carro novo' : 'baixa de preço')).join(' e ')}`,
       '', `(código do alerta: ${codigoPeneira(av)})`];
@@ -437,7 +444,7 @@
   function itemCarro(c, extra) {
     return `<li class="pepita-item"><a href="#${c.id}" data-alvo="${c.id}">
       ${c.capa ? `<img src="img/${c.id}.jpg" alt="" width="64" height="48">` : '<span></span>'}
-      <span><b>C 300 ${c.ano} · ${esc(c.cor)}</b><small>${c.km ? milKm(c.km) + ' · ' : ''}${esc(c.cid || c.uf)}${c.cid ? '/' + c.uf : ''}</small></span>
+      <span><b>${NOME} ${c.ano} · ${esc(c.cor)}</b><small>${c.km || c.zero ? kmTxt(c) + ' · ' : ''}${esc(c.cid || c.uf)}${c.cid ? '/' + c.uf : ''}</small></span>
       <span class="pp">${extra}</span></a></li>`;
   }
   function abrirMinas() {
@@ -476,7 +483,7 @@
         if (novos.length > 6) h += `<button type="button" class="minas-todos" id="minas-todos">Ver os ${novos.length} novos na lista</button>`;
       }
       if (saiu.length) h += `<h3>Saíram do ar</h3><ul class="minas-saiu">${saiu.map((e) =>
-        `<li><span><b>C 300 ${e.ano} · ${esc(e.cor)}</b> · ${e.km ? milKm(e.km) + ' · ' : ''}${esc(e.cid || e.uf)}${e.cid ? '/' + e.uf : ''}</span><span>${e.p ? reais(e.p) : ''}</span></li>`).join('')}</ul>`;
+        `<li><span><b>${NOME} ${e.ano} · ${esc(e.cor)}</b> · ${e.km ? milKm(e.km) + ' · ' : ''}${esc(e.cid || e.uf)}${e.cid ? '/' + e.uf : ''}</span><span>${e.p ? reais(e.p) : ''}</span></li>`).join('')}</ul>`;
     }
     $('#minas-corpo').innerHTML = h;
     const quando = MINAS.length ? dataBR(MINAS[MINAS.length - 1].d) : null;
@@ -503,7 +510,7 @@
   async function iniciar() {
     let pacote;
     try {
-      const r = await fetch('dados.json', { cache: 'no-cache' });
+      const r = await fetch(ARQ, { cache: 'no-cache' });
       if (!r.ok) throw new Error(r.status);
       pacote = await r.json();
     } catch (e) {
@@ -519,8 +526,11 @@
     $('#h-data').textContent = new Date(ULT + 'T12:00').toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
     $('#r-fipe').textContent = `código ${pacote.fipe.codigo} (${pacote.fipe.modelo}), referência de ${pacote.fipe.mes}`;
     KM_MEDIA = pacote.km_media || {};
-    $('#tabela-fipe tbody').innerHTML = Object.entries(pacote.fipe.anos).filter(([a]) => D.some((c) => String(c.ano) === a))
-      .map(([a, v]) => `<tr><td>${a}</td><td>${reais(v)}</td><td>${KM_MEDIA[a] ? milKm(KM_MEDIA[a]) : '—'}</td></tr>`).join('');
+    // carro 0 km é comparado com a FIPE de zero km (fipe.zero), o usado com a do ano
+    $('#tabela-fipe tbody').innerHTML = Object.entries(pacote.fipe.anos).filter(([a]) => D.some((c) => !c.zero && String(c.ano) === a))
+      .map(([a, v]) => `<tr><td>${a}</td><td>${reais(v)}</td><td>${KM_MEDIA[a] ? milKm(KM_MEDIA[a]) : '—'}</td></tr>`).join('')
+      + Object.entries(pacote.fipe.zero || {}).filter(([a]) => D.some((c) => c.zero && String(c.ano) === a))
+        .map(([a, v]) => `<tr><td>${a} 0 km</td><td>${reais(v)}</td><td>—</td></tr>`).join('');
 
     // link de um carro só (#carro=id): lido antes de lerUrl, porque gravarUrl reescreve o endereço
     const carroAlvo = new URLSearchParams(location.hash.slice(1)).get('carro');

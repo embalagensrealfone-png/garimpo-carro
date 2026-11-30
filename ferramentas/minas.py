@@ -10,14 +10,32 @@
 import html, json, pathlib, re, struct, subprocess, sys, tempfile, time, urllib.request, datetime as dt
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
-COLETA = raiz / 'dados/minas/coleta'
-EVENTOS = raiz / 'dados/minas/eventos.json'
-ARQ = raiz / 'dados/c300.json'
+# ── Modelos garimpados. Sem --modelo é a C 300 (como sempre foi). O Tiggo 9 2.0 entrou em 30/11/2026:
+#    python3 ferramentas/minas.py --modelo tiggo9 juntar   (e assim por diante)
+MODELOS = {
+    'c300': {'arq': 'dados/c300.json', 'minas': 'dados/minas', 'id': 'c300', 'mod': 'C 300 AMG Line EQ Boost híbrido',
+             'wm': 'https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/{}/{}',
+             'coletores': ['usadosbr', 'socarrao', 'mobiauto', 'olx', 'mercadolivre']},
+    # Tiggo 9 a combustão (2.0 TGDi). Em 30/11/2026 só existia 0 km de concessionária: Webmotors (pelo Chrome),
+    # OLX e Facebook; Mobiauto, Mercado Livre, UsadosBR, Só Carrão, Chaves na Mão e Napista não tinham nenhum.
+    'tiggo9': {'arq': 'dados/tiggo9.json', 'minas': 'dados/minas/tiggo9', 'id': 't9', 'mod': 'Tiggo 9 2.0 TGDi AWD', 'zero': True,
+               'wm': 'https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/{}/{}',
+               'coletores': ['olx'], 'olx': ('https://www.olx.com.br/autos-e-pecas/carros-vans-e-utilitarios?q=tiggo%209%202.0%20tgdi',
+                                             r'Tiggo 9 2\.0 TGDi[^|]*? (\d{4}) \| ([\d.]+) km \| (\w+)')},
+}
+if '--modelo' in sys.argv:
+    i = sys.argv.index('--modelo'); NOME_MODELO = sys.argv[i + 1]; del sys.argv[i:i + 2]
+else:
+    NOME_MODELO = 'c300'
+CFG = MODELOS[NOME_MODELO]
+COLETA = raiz / CFG['minas'] / 'coleta'
+EVENTOS = raiz / CFG['minas'] / 'eventos.json'
+ARQ = raiz / CFG['arq']
 HOJE = dt.date.today().isoformat()
 UA = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) '
                     'Chrome/130.0.0.0 Safari/537.36', 'Accept-Language': 'pt-BR,pt;q=0.9'}
 CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
-ANOS = range(2022, 2026)
+ANOS = range(2026, 2028) if NOME_MODELO == 'tiggo9' else range(2022, 2026)
 UFS = {'acre': 'AC', 'alagoas': 'AL', 'amapa': 'AP', 'amazonas': 'AM', 'bahia': 'BA', 'ceara': 'CE',
        'distrito-federal': 'DF', 'espirito-santo': 'ES', 'goias': 'GO', 'maranhao': 'MA', 'mato-grosso': 'MT',
        'mato-grosso-do-sul': 'MS', 'minas-gerais': 'MG', 'para': 'PA', 'paraiba': 'PB', 'parana': 'PR',
@@ -27,7 +45,7 @@ UFS = {'acre': 'AC', 'alagoas': 'AL', 'amapa': 'AP', 'amazonas': 'AM', 'bahia': 
 CORES = ['Preto', 'Branco', 'Cinza', 'Prata', 'Azul', 'Vermelho', 'Verde', 'Marrom', 'Bege']
 sem_acento = lambda s: __import__('unicodedata').normalize('NFD', str(s or '')).encode('ascii', 'ignore').decode().lower()
 num = lambda s: int(re.sub(r'\D', '', s) or 0)
-cor_ok = lambda s: next((c for c in CORES if c.lower() == (s or '').strip().lower()),
+cor_ok = lambda s: 'Não informada' if (s or '').strip().lower() in ('indefinida', 'outra', 'outros') else next((c for c in CORES if c.lower() == (s or '').strip().lower()),
                         (s or '').strip().title() if re.fullmatch(r'[A-Za-zÀ-ú ]{3,}', (s or '').strip()) else 'Não informada')
 
 
@@ -130,18 +148,20 @@ def mobiauto():
 def olx():
     out, vistos = [], set()
     for pag in range(1, 8):
-        s = chrome('https://www.olx.com.br/autos-e-pecas/carros-vans-e-utilitarios/mercedes-benz/c-300' + (f'?o={pag}' if pag > 1 else ''))
+        busca, titulo = CFG.get('olx', ('https://www.olx.com.br/autos-e-pecas/carros-vans-e-utilitarios/mercedes-benz/c-300',
+                                        r'C-300 AMG Line[^|]*? (\d{4}) \| ([\d.]+) km \| (\w+)'))
+        s = chrome(busca + (('&' if '?' in busca else '?') + f'o={pag}' if pag > 1 else ''))
         novos = 0
         for m, pedaco in fatias(s, r'href="https://([a-z]{2})\.olx\.com\.br/[^"]+-(\d{9,})"', 2):
             uf, oid = m.group(1), m.group(2)
             if oid in vistos: continue
             vistos.add(oid); novos += 1
             t = texto(pedaco)
-            a = re.search(r'C-300 AMG Line[^|]*? (\d{4}) \| ([\d.]+) km \| (\w+)', t)
+            a = re.search(titulo, t)
             if not a or int(a.group(1)) not in ANOS: continue
             # "Reduziu o preço" mostra o antigo e o atual: o atual é o menor
             precos = [num(p) for p in re.findall(r'R\$\s*([\d.]+)', t)]
-            precos = [p for p in precos if p >= 50000]   # "R$ 25" e outros números soltos do cartão não são preço de C 300
+            precos = [p for p in precos if p >= 50000]   # "R$ 25" e outros números soltos do cartão não são preço de carro
             ult = [x for x in re.finditer(r'R\$\s*[\d.]+ \| (?!R\$)([^|]+?) \|', t)
                    if not re.match(r'Online|Avalia|Aceita|\d', x.group(1))]
             out.append({'u': f'https://{uf}.olx.com.br/vi/{oid}', 'id': oid, 'ano': int(a.group(1)), 'km': num(a.group(2)),
@@ -169,8 +189,9 @@ def mercadolivre(d):
 def coletar():
     COLETA.mkdir(parents=True, exist_ok=True)
     d = json.loads(ARQ.read_text())
-    for nome, f in [('usadosbr', usadosbr), ('socarrao', socarrao), ('mobiauto', mobiauto), ('olx', olx),
-                    ('mercadolivre', lambda: mercadolivre(d))]:
+    todos = [('usadosbr', usadosbr), ('socarrao', socarrao), ('mobiauto', mobiauto), ('olx', olx),
+             ('mercadolivre', lambda: mercadolivre(d))]
+    for nome, f in [x for x in todos if x[0] in CFG['coletores']]:
         try:
             anuncios = f()
         except Exception as e:
@@ -193,6 +214,13 @@ def chave(site, u):
 
 
 def mesmo_carro(c, a):
+    # 0 km de concessionária (Tiggo 9): não há km para comparar. É o mesmo anúncio em outro site quando bate
+    # cidade, ano, cor (se os dois dizem) e preço até 1% — e a loja, quando os dois sites dizem qual é
+    if CFG.get('zero') and c['km'] <= 100 and a.get('km', 0) <= 100 and c['preco'] and a.get('p'):
+        cores = {c.get('cor'), a.get('cor')} - {None, '', 'Não informada'}
+        lojas = {sem_acento(c.get('loja')), sem_acento(a.get('loja'))} - {''}
+        return (c.get('uf') == a['uf'] and c['ano'] == a['ano'] and sem_acento(c.get('cid')) == sem_acento(a.get('cid'))
+                and len(cores) <= 1 and len(lojas) <= 1 and abs(c['preco'] / a['p'] - 1) <= 0.01)
     if not (c.get('uf') == a['uf'] and abs(c['ano'] - a['ano']) <= 1 and c['km'] and a['km'] and c['preco'] and a['p']):
         return False
     if abs(c['km'] - a['km']) > 300: return False
@@ -373,7 +401,7 @@ def juntar():
             c['preco'] = novo
 
     # anúncio novo: primeiro tenta ligar a um carro que já temos (repost, outro site), senão é carro novo
-    n = max(int(c['id'].split('-')[1]) for c in d)
+    n = max((int(c['id'].split('-')[1]) for c in d), default=0)
     novos_carros = 0
     candidatos.sort(key=lambda x: PRIORIDADE.index(x[0]) if x[0] in PRIORIDADE else 99)
     # carro que saiu nos últimos 30 dias também entra na comparação: o vendedor tira o anúncio e põe de novo
@@ -383,7 +411,9 @@ def juntar():
     for site, a in candidatos:
         # mais de um carro pode bater: fica o mais parecido (mesma cidade, depois km e preço mais perto).
         # Antes pegava o primeiro da lista e ligou um anúncio de Ribeirão Preto a um carro de Votorantim.
-        iguais = [c for c in ativos + voltaram if mesmo_carro(c, a)]
+        # 0 km: dois anúncios do MESMO site são duas ofertas (a loja põe um por cor/unidade), nunca o mesmo carro
+        iguais = [c for c in ativos + voltaram if mesmo_carro(c, a)
+                  and not (CFG.get('zero') and a.get('km', 0) <= 100 and any(l['s'] == site for l in c['links']))]
         alvo = min(iguais, key=lambda c: (sem_acento(c.get('cid')) != sem_acento(a.get('cid')), abs(c['km'] - a['km']),
                                           abs(c['preco'] - a['p'])), default=None)
         foto = None
@@ -422,11 +452,11 @@ def juntar():
             if alvo['cor'] == 'Não informada' and a.get('cor') not in (None, '', 'Não informada'): alvo['cor'] = a['cor']
             if not alvo['cid'] and a.get('cid'): alvo['cid'] = a['cid']
             continue
-        n += 1; idc = f'c300-{n:03d}'
+        n += 1; idc = f"{CFG['id']}-{n:03d}"
         al = []
-        if a.get('unico') and a.get('garantia'): al.append('Único dono, com garantia de fábrica (anúncio)')
+        if a.get('unico') and a.get('garantia') and not CFG.get('zero'): al.append('Único dono, com garantia de fábrica (anúncio)')
         elif a.get('unico'): al.append('Único dono (anúncio)')
-        elif a.get('garantia'): al.append('Com garantia de fábrica (anúncio)')
+        elif a.get('garantia') and not CFG.get('zero'): al.append('Com garantia de fábrica (anúncio)')   # 0 km: todo tem
         detalhes(site, a); link['c'] = a.get('cid', '')
         tem_capa = False
         if foto and foto.exists():
@@ -434,9 +464,9 @@ def juntar():
         elif a.get('img'):
             try: capa(idc, a['img']); tem_capa = True
             except Exception as e: print('  sem capa', idc, e)
-        c = {'ano': a['ano'], 'fab': '', 'mod': 'C 300 AMG Line EQ Boost híbrido', 'cor': a.get('cor') or 'Não informada',
+        c = {'ano': a['ano'], 'fab': '', 'mod': CFG['mod'], 'cor': a.get('cor') or 'Não informada',
              'banco': 'Não aparece', 'preco': a['p'], 'km': a['km'], 'cid': a['cid'], 'uf': a['uf'], 'bl': bool(a.get('bl')),
-             'links': [link], 'al': al, 'dt': HOJE, 'id': idc, 'capa': tem_capa}
+             'links': [link], 'al': al, 'dt': HOJE, 'id': idc, 'capa': tem_capa, **({'loja': a['loja']} if a.get('loja') else {})}
         d.append(c); ativos.append(c); novos_carros += 1
         ev(t='novo', id=idc)
 
@@ -483,7 +513,7 @@ def conhecidos():
 
 def webmotors(arquivo):
     """Lê as fatias coladas do Chrome (linhas S|, P|, N|) e grava dados/minas/coleta/webmotors.json."""
-    U = 'https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/{}/{}'
+    U = CFG['wm']
     snap = {'site': 'Webmotors', 'quando': HOJE, 'forma': 'diferenca', 'saiu': [], 'preco': {}, 'novos': [], 'km': {}}
     for ln in pathlib.Path(arquivo).read_text().splitlines():
         f = ln.strip().split('|')
@@ -494,9 +524,10 @@ def webmotors(arquivo):
             snap['km'][i] = {'u': U.format(ano, i), 'ano': int(ano), 'km': int(km), 'cid': cid, 'uf': uf, 'p': int(p),
                              'img': img.replace('~', 'https://image.webmotors.com.br/_fotos/anunciousados/gigante/') if img else ''}
         elif f[0] == 'N':
-            _, i, ano, km, cid, uf, p, cor, fl, img = f
+            _, i, ano, km, cid, uf, p, cor, fl, img = f[:10]
+            seg = f[10] if len(f) > 10 else ano                   # pedaço do endereço com o ano (Tiggo: 2026-2027)
             if 'LEIL' in fl: print('ATENÇÃO: anúncio fala de leilão, confira à mão:', i)
-            snap['novos'].append({'u': U.format(ano, i), 'ano': int(ano), 'km': int(km), 'cid': cid, 'uf': uf, 'p': int(p),
+            snap['novos'].append({'u': U.format(seg, i), 'loja': f[11] if len(f) > 11 else '', 'ano': int(ano), 'km': int(km), 'cid': cid, 'uf': uf, 'p': int(p),
                                   'cor': cor_ok(cor), 'bl': 'BLIND' in fl, 'unico': 'UNICO' in fl, 'garantia': 'GAR' in fl,
                                   'img': img.replace('~', 'https://image.webmotors.com.br/_fotos/anunciousados/gigante/') if img else ''})
     total = sum(1 for c in json.loads(ARQ.read_text()) if not c.get('saiu') for l in c['links'] if l['s'] == 'Webmotors')

@@ -121,3 +121,25 @@ Os telefones ficam em `dados/privado/`, fora do git (o repositório é público)
   para `hist`, e o cartão no site mostra o selo "Baixou R$ X".
 - A coleta aplicada vai para `dados/minas/coleta/feito-AAAA-MM-DD/`. Assim, rodar o `juntar` de novo
   não aplica a mesma coleta duas vezes.
+
+## Tiggo 9 2.0 TGDi (0 km) — segundo garimpo, desde 30/11/2026
+
+Mesmo fluxo, com `--modelo tiggo9` em todo comando do minas.py:
+
+```bash
+python3 ferramentas/minas.py --modelo tiggo9 coletar      # só OLX (Mobiauto, ML, Só Carrão e UsadosBR ainda não têm anúncio)
+python3 ferramentas/minas.py --modelo tiggo9 juntar
+python3 ferramentas/gerar.py tiggo9                       # gera site/tiggo9.json (sem argumento gera os dois)
+```
+
+- Webmotors: na aba de busca, antes de colar `webmotors.js`, cole isto (o script lê o modelo daqui e devolve fatias de 6 linhas):
+
+```js
+window.MODELO_WM = { busca:'https://www.webmotors.com.br/carros/estoque/caoa-chery/tiggo-9?tipoveiculo=carros&marca1=caoa-chery&modelo1=tiggo-9&page=', link:'/comprar/caoa-chery/tiggo-9/', versao:'/20-tgdi-', anos:[2026,2027], minimo:20 };
+```
+
+- Tire antes o filtro de cidade (o chip "Içara" que o Webmotors recoloca), senão a leitura volta 0.
+- Carro 0 km: o mesmo carro em sites diferentes só é juntado se bater cidade, ano, cor, loja e preço (1%). Dois anúncios do mesmo site nunca são juntados (concessionária anuncia vários iguais).
+- FIPE fica em `dados/fipe-tiggo9.json` (`zero` = valor 0 km, `anos` = usado). Atualizar todo mês.
+- Página: `site/tiggo9.html`. Dados e eventos: `dados/tiggo9.json` e `dados/minas/tiggo9/`.
+- `alertas.py` ainda só cobre a C 300.
