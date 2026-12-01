@@ -407,7 +407,7 @@ def juntar():
     # carro que saiu nos últimos 30 dias também entra na comparação: o vendedor tira o anúncio e põe de novo
     # (em 27/11 a prata de Brasília "saiu" de manhã e voltou à noite com outro número e 1.200 km a mais)
     limite = (dt.date.today() - dt.timedelta(days=30)).isoformat()
-    voltaram = [c for c in d if c.get('saiu') and c['saiu'] >= limite]
+    voltaram = [c for c in d if c.get('saiu') and c['saiu'] >= limite and not c.get('vendido')]   # 'vendido': loja confirmou, não volta
     for site, a in candidatos:
         # mais de um carro pode bater: fica o mais parecido (mesma cidade, depois km e preço mais perto).
         # Antes pegava o primeiro da lista e ligou um anúncio de Ribeirão Preto a um carro de Votorantim.
