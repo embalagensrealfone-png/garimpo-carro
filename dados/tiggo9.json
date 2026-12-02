@@ -159,7 +159,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Branco",
   "banco": "Não aparece",
-  "preco": 249990,
+  "preco": 254990,
   "km": 0,
   "cid": "Uberlândia",
   "uf": "MG",
@@ -167,8 +167,8 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82107305",
-    "p": 249990,
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82855099",
+    "p": 254990,
     "c": "Uberlândia"
    }
   ],
@@ -176,7 +176,13 @@
   "dt": "2026-11-30",
   "id": "t9-007",
   "capa": true,
-  "loja": "Urca Chery"
+  "loja": "Urca Chery",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 249990
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -184,7 +190,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Preto",
   "banco": "Não aparece",
-  "preco": 249990,
+  "preco": 254990,
   "km": 0,
   "cid": "Mogi das Cruzes",
   "uf": "SP",
@@ -193,7 +199,7 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82136117",
-    "p": 249990,
+    "p": 254990,
     "c": "Mogi das Cruzes"
    }
   ],
@@ -201,7 +207,13 @@
   "dt": "2026-11-30",
   "id": "t9-008",
   "capa": true,
-  "loja": "Chery Amur"
+  "loja": "Chery Amur",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 249990
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -234,7 +246,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Preto",
   "banco": "Não aparece",
-  "preco": 249990,
+  "preco": 254990,
   "km": 0,
   "cid": "São Paulo",
   "uf": "SP",
@@ -243,7 +255,7 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/81664361",
-    "p": 249990,
+    "p": 254990,
     "c": "São Paulo"
    }
   ],
@@ -251,38 +263,19 @@
   "dt": "2026-11-30",
   "id": "t9-010",
   "capa": true,
-  "loja": "Caoa Chery Weimotors"
+  "loja": "Caoa Chery Weimotors",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 249990
+   }
+  ]
  },
  {
   "ano": 2027,
   "fab": "",
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Branco",
-  "banco": "Não aparece",
-  "preco": 249990,
-  "km": 0,
-  "cid": "São Paulo",
-  "uf": "SP",
-  "bl": false,
-  "links": [
-   {
-    "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82064154",
-    "p": 249990,
-    "c": "São Paulo"
-   }
-  ],
-  "al": [],
-  "dt": "2026-11-30",
-  "id": "t9-011",
-  "capa": true,
-  "loja": "Caoa Chery Weimotors"
- },
- {
-  "ano": 2027,
-  "fab": "",
-  "mod": "Tiggo 9 2.0 TGDi AWD",
-  "cor": "Cinza",
   "banco": "Não aparece",
   "preco": 254990,
   "km": 0,
@@ -292,16 +285,22 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82235477",
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82064154",
     "p": 254990,
     "c": "São Paulo"
    }
   ],
   "al": [],
   "dt": "2026-11-30",
-  "id": "t9-012",
+  "id": "t9-011",
   "capa": true,
-  "loja": "Caoa Chery Ceasa"
+  "loja": "Caoa Chery Weimotors",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 249990
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -309,7 +308,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Cinza",
   "banco": "Não aparece",
-  "preco": 252990,
+  "preco": 259990,
   "km": 0,
   "cid": "São Paulo",
   "uf": "SP",
@@ -317,8 +316,39 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/81445717",
-    "p": 252990,
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82861598",
+    "p": 259990,
+    "c": "São Paulo"
+   }
+  ],
+  "al": [],
+  "dt": "2026-11-30",
+  "id": "t9-012",
+  "capa": true,
+  "loja": "Caoa Chery Ceasa",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 254990
+   }
+  ]
+ },
+ {
+  "ano": 2027,
+  "fab": "",
+  "mod": "Tiggo 9 2.0 TGDi AWD",
+  "cor": "Cinza",
+  "banco": "Não aparece",
+  "preco": 259990,
+  "km": 0,
+  "cid": "São Paulo",
+  "uf": "SP",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82864379",
+    "p": 259990,
     "c": "São Paulo"
    }
   ],
@@ -326,7 +356,13 @@
   "dt": "2026-11-30",
   "id": "t9-013",
   "capa": true,
-  "loja": "Caoa Chery Anhanguera"
+  "loja": "Caoa Chery Anhanguera",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 252990
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -409,7 +445,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Preto",
   "banco": "Não aparece",
-  "preco": 249990,
+  "preco": 254990,
   "km": 0,
   "cid": "Uberlândia",
   "uf": "MG",
@@ -417,8 +453,8 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82097859",
-    "p": 249990,
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82855111",
+    "p": 254990,
     "c": "Uberlândia"
    }
   ],
@@ -426,7 +462,13 @@
   "dt": "2026-11-30",
   "id": "t9-017",
   "capa": true,
-  "loja": "Urca Chery"
+  "loja": "Urca Chery",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 249990
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -690,7 +732,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Preto",
   "banco": "Não aparece",
-  "preco": 249990,
+  "preco": 254990,
   "km": 0,
   "cid": "São Paulo",
   "uf": "SP",
@@ -698,8 +740,8 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/81839510",
-    "p": 249990,
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82856612",
+    "p": 254990,
     "c": "São Paulo"
    }
   ],
@@ -707,7 +749,13 @@
   "dt": "2026-11-30",
   "id": "t9-028",
   "capa": true,
-  "loja": "Caoa Chery Anhaia Melo"
+  "loja": "Caoa Chery Anhaia Melo",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 249990
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -715,7 +763,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Preto",
   "banco": "Não aparece",
-  "preco": 249999,
+  "preco": 254990,
   "km": 0,
   "cid": "Uberlândia",
   "uf": "MG",
@@ -723,8 +771,8 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82097853",
-    "p": 249999,
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82855115",
+    "p": 254990,
     "c": "Uberlândia"
    }
   ],
@@ -732,7 +780,13 @@
   "dt": "2026-11-30",
   "id": "t9-029",
   "capa": true,
-  "loja": "Urca Chery"
+  "loja": "Urca Chery",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 249999
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -740,7 +794,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Cinza",
   "banco": "Não aparece",
-  "preco": 254990,
+  "preco": 259990,
   "km": 0,
   "cid": "Piracicaba",
   "uf": "SP",
@@ -748,8 +802,8 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82573004",
-    "p": 254990,
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82855973",
+    "p": 259990,
     "c": "Piracicaba"
    }
   ],
@@ -757,7 +811,13 @@
   "dt": "2026-11-30",
   "id": "t9-030",
   "capa": true,
-  "loja": "Caoa Chery"
+  "loja": "Caoa Chery",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 254990
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -765,7 +825,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Branco",
   "banco": "Não aparece",
-  "preco": 249999,
+  "preco": 254990,
   "km": 0,
   "cid": "Uberlândia",
   "uf": "MG",
@@ -773,8 +833,8 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82111785",
-    "p": 249999,
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82855084",
+    "p": 254990,
     "c": "Uberlândia"
    }
   ],
@@ -782,7 +842,13 @@
   "dt": "2026-11-30",
   "id": "t9-031",
   "capa": true,
-  "loja": "Urca Chery"
+  "loja": "Urca Chery",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 249999
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -815,7 +881,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Branco",
   "banco": "Não aparece",
-  "preco": 254990,
+  "preco": 256990,
   "km": 0,
   "cid": "Rio Verde",
   "uf": "GO",
@@ -823,8 +889,8 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82144041",
-    "p": 254990,
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82863385",
+    "p": 256990,
     "c": "Rio Verde"
    }
   ],
@@ -832,7 +898,13 @@
   "dt": "2026-11-30",
   "id": "t9-033",
   "capa": true,
-  "loja": "Urca Chery RIO Verde"
+  "loja": "Urca Chery RIO Verde",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 254990
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -840,7 +912,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Branco",
   "banco": "Não aparece",
-  "preco": 252990,
+  "preco": 259990,
   "km": 0,
   "cid": "São Paulo",
   "uf": "SP",
@@ -848,8 +920,8 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/81839628",
-    "p": 252990,
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82856629",
+    "p": 259990,
     "c": "São Paulo"
    }
   ],
@@ -857,7 +929,13 @@
   "dt": "2026-11-30",
   "id": "t9-034",
   "capa": true,
-  "loja": "Caoa Chery Anhaia Melo"
+  "loja": "Caoa Chery Anhaia Melo",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 252990
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -865,7 +943,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Branco",
   "banco": "Não aparece",
-  "preco": 254990,
+  "preco": 256990,
   "km": 0,
   "cid": "São Paulo",
   "uf": "SP",
@@ -873,8 +951,8 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82230436",
-    "p": 254990,
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82856662",
+    "p": 256990,
     "c": "São Paulo"
    }
   ],
@@ -882,7 +960,13 @@
   "dt": "2026-11-30",
   "id": "t9-035",
   "capa": true,
-  "loja": "Caoa Chery Anhaia Melo"
+  "loja": "Caoa Chery Anhaia Melo",
+  "hist": [
+   {
+    "d": "2026-12-02",
+    "p": 254990
+   }
+  ]
  },
  {
   "ano": 2027,
