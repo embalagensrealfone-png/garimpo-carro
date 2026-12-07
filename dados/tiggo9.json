@@ -1255,7 +1255,9 @@
   "dt": "2026-12-06",
   "id": "t9-045",
   "capa": true,
-  "loja": "V12 SIA E Soma Suzuki"
+  "loja": "V12 SIA E Soma Suzuki",
+  "vendido": "Anúncio falso: Carlos ligou na V12 em 07/12 e a loja disse que não era deles",
+  "saiu": "2026-12-07"
  },
  {
   "ano": 2027,
@@ -1306,5 +1308,30 @@
   "id": "t9-047",
   "capa": true,
   "loja": "Triad Blindados"
+ },
+ {
+  "ano": 2027,
+  "fab": "",
+  "mod": "Tiggo 9 2.0 TGDi AWD",
+  "cor": "Branco",
+  "banco": "Não aparece",
+  "preco": 255900,
+  "km": 500,
+  "cid": "Rio Claro",
+  "uf": "SP",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82961869",
+    "p": 255900,
+    "c": "Rio Claro"
+   }
+  ],
+  "al": [],
+  "dt": "2026-12-07",
+  "id": "t9-048",
+  "capa": true,
+  "loja": "Jaragua Veiculos"
  }
 ]
