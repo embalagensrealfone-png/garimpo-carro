@@ -530,9 +530,10 @@ def webmotors(arquivo):
             snap['novos'].append({'u': U.format(seg, i), 'loja': f[11] if len(f) > 11 else '', 'ano': int(ano), 'km': int(km), 'cid': cid, 'uf': uf, 'p': int(p),
                                   'cor': cor_ok(cor), 'bl': 'BLIND' in fl, 'unico': 'UNICO' in fl, 'garantia': 'GAR' in fl,
                                   'img': img.replace('~', 'https://image.webmotors.com.br/_fotos/anunciousados/gigante/') if img else ''})
-    total = sum(1 for c in json.loads(ARQ.read_text()) if not c.get('saiu') for l in c['links'] if l['s'] == 'Webmotors')
-    if len(snap['saiu']) > max(20, total * 0.25):
-        return print(f"Webmotors: {len(snap['saiu'])} anúncios 'saíram' de uma vez — leitura incompleta (filtro de cidade?). Nada gravado.")
+    ativos = [l['u'].rstrip('/').split('/')[-1] for c in json.loads(ARQ.read_text()) if not c.get('saiu') for l in c['links'] if l['s'] == 'Webmotors']
+    reais = len(set(snap['saiu']) & set(ativos))          # só conta quem ainda estava no ar (ids antigos de carro que já saiu não pesam)
+    if reais > max(20, len(ativos) * 0.25):
+        return print(f"Webmotors: {reais} anúncios no ar 'saíram' de uma vez — leitura incompleta (filtro de cidade?). Nada gravado.")
     COLETA.mkdir(parents=True, exist_ok=True)
     (COLETA / 'webmotors.json').write_text(json.dumps(snap, ensure_ascii=False, indent=1))
     print(f"Webmotors: saíram {len(snap['saiu'])}, mudou preço {len(snap['preco'])}, km diferente {len(snap['km'])}, "

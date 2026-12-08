@@ -623,7 +623,7 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2023/82958590",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2023/82994023",
     "p": 278990,
     "c": "Ribeirão Preto"
    }
@@ -735,7 +735,7 @@
   "mod": "C 300 AMG Line EQ Boost híbrido",
   "cor": "Preto",
   "banco": "Caramelo",
-  "preco": 279900,
+  "preco": 259900,
   "km": 31500,
   "cid": "Porto Alegre",
   "uf": "RS",
@@ -744,14 +744,20 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2021-2022/81985767",
-    "p": 279900,
+    "p": 259900,
     "c": "Porto Alegre"
    }
   ],
   "al": [],
   "dt": "2026-11-22",
   "id": "c300-025",
-  "capa": true
+  "capa": true,
+  "hist": [
+   {
+    "d": "2026-12-08",
+    "p": 279900
+   }
+  ]
  },
  {
   "ano": 2022,
@@ -1078,14 +1084,14 @@
   "bl": false,
   "links": [
    {
-    "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2021-2022/82329972",
+    "s": "OLX",
+    "u": "https://sp.olx.com.br/vi/1553377894",
     "p": 285000,
     "c": "São Paulo"
    },
    {
-    "s": "OLX",
-    "u": "https://sp.olx.com.br/vi/1553377894",
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2021-2022/82329972",
     "p": 285000,
     "c": "São Paulo"
    }
@@ -1093,7 +1099,8 @@
   "al": [],
   "dt": "2026-11-22",
   "id": "c300-037",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-08"
  },
  {
   "ano": 2022,
@@ -1588,6 +1595,12 @@
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2023/82911618",
     "p": 298900,
     "c": "Guarulhos"
+   },
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2023/82976746",
+    "p": 288800,
+    "c": "São Paulo"
    }
   ],
   "al": [],
@@ -1755,7 +1768,8 @@
   "al": [],
   "dt": "2026-11-22",
   "id": "c300-057",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-08"
  },
  {
   "ano": 2023,
@@ -1815,30 +1829,6 @@
     "s": "Facebook",
     "u": "https://www.facebook.com/marketplace/item/2336343353787418",
     "p": 299900,
-    "c": "Balneário Camboriú"
-   },
-   {
-    "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/79158928",
-    "p": 279990,
-    "c": "Joinville"
-   },
-   {
-    "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/79519136",
-    "p": 279990,
-    "c": "Florianópolis"
-   },
-   {
-    "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/79621249",
-    "p": 279990,
-    "c": "Joinville"
-   },
-   {
-    "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/80045316",
-    "p": 279990,
     "c": "Balneário Camboriú"
    },
    {
@@ -2104,7 +2094,8 @@
     "d": "2026-11-26",
     "p": 299990
    }
-  ]
+  ],
+  "saiu": "2026-12-08"
  },
  {
   "ano": 2024,
@@ -2719,7 +2710,7 @@
    {
     "s": "Mobiauto",
     "u": "https://www.mobiauto.com.br/comprar/carros/x/mercedes-benz/c-300/2024/x/detalhes/33855798",
-    "p": 315900,
+    "p": 308900,
     "c": "Itajaí"
    }
   ],
@@ -2831,16 +2822,16 @@
   "bl": false,
   "links": [
    {
-    "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/82953862",
-    "p": 315000,
-    "c": "Passo Fundo"
-   },
-   {
     "s": "OLX",
     "u": "https://rs.olx.com.br/vi/1550114701",
     "p": 315000,
     "c": ""
+   },
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/82971533",
+    "p": 315000,
+    "c": "Passo Fundo"
    }
   ],
   "al": [],
@@ -3318,7 +3309,7 @@
   "cor": "Azul",
   "banco": "Preto",
   "preco": 317890,
-  "km": 20500,
+  "km": 24000,
   "cid": "Santos",
   "uf": "SP",
   "bl": false,
@@ -3763,12 +3754,6 @@
     "c": "São Paulo"
    },
    {
-    "s": "Mobiauto",
-    "u": "https://www.mobiauto.com.br/comprar/carros/x/mercedes-benz/c-300/2025/x/detalhes/34245433",
-    "p": 339000,
-    "c": "São Paulo"
-   },
-   {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/82942553",
     "p": 339000,
@@ -4142,8 +4127,8 @@
   "bl": true,
   "links": [
    {
-    "s": "Mercado Livre",
-    "u": "https://carro.mercadolivre.com.br/MLB-8003215914-mercedes-c300-amg-line-_JM",
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2023/82977881",
     "p": 339000,
     "c": "São Paulo"
    }
@@ -5351,12 +5336,6 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/82579357",
-    "p": 350000,
-    "c": "Araras"
-   },
-   {
-    "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/82895518",
     "p": 350000,
     "c": "São Paulo"
@@ -5626,6 +5605,12 @@
     "u": "https://es.olx.com.br/vi/1555407521",
     "p": 259000,
     "c": "Vila Velha"
+   },
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2022/82970808",
+    "p": 259000,
+    "c": "Vila Velha"
    }
   ],
   "al": [
@@ -5891,33 +5876,21 @@
   "mod": "C 300 AMG Line EQ Boost híbrido",
   "cor": "Azul",
   "banco": "Preto",
-  "preco": 329900,
+  "preco": 359900,
   "km": 15000,
   "cid": "Belém",
   "uf": "PA",
   "bl": false,
   "links": [
    {
-    "s": "Mobiauto",
-    "u": "https://www.mobiauto.com.br/comprar/carros/x/mercedes-benz/c-300/2023/x/detalhes/34045378",
-    "p": 329900,
-    "c": "Belém"
-   },
-   {
-    "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2023/82704018",
-    "p": 329900,
-    "c": "Belém"
-   },
-   {
-    "s": "UsadosBR",
-    "u": "https://www.usadosbr.com/carros-e-utilitarios/mercedes-benz/c-300/2-0-eq-boost-hibrido-amg-line/2023-azul-belem-para-442",
-    "p": 329900,
-    "c": "Belém"
-   },
-   {
     "s": "OLX",
     "u": "https://pa.olx.com.br/vi/1559106193",
+    "p": 359900,
+    "c": "Belém"
+   },
+   {
+    "s": "Mobiauto",
+    "u": "https://www.mobiauto.com.br/comprar/carros/x/mercedes-benz/c-300/2023/x/detalhes/34259394",
     "p": 359900,
     "c": "Belém"
    }
@@ -5925,7 +5898,13 @@
   "al": [],
   "dt": "2026-11-24",
   "id": "c300-194",
-  "capa": true
+  "capa": true,
+  "hist": [
+   {
+    "d": "2026-12-08",
+    "p": 329900
+   }
+  ]
  },
  {
   "ano": 2024,
@@ -5940,12 +5919,6 @@
   "bl": true,
   "links": [
    {
-    "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/82366247",
-    "p": 386900,
-    "c": "Rio de Janeiro"
-   },
-   {
     "s": "OLX",
     "u": "https://rj.olx.com.br/vi/1553623669",
     "p": 386900,
@@ -5954,6 +5927,12 @@
    {
     "s": "UsadosBR",
     "u": "https://www.usadosbr.com/carros-e-utilitarios/mercedes-benz/c-300/2-0-eq-boost-hibrido-amg-line/2024-cinza-rio-de-janeiro-rio-de-janeiro-39234",
+    "p": 386900,
+    "c": "Rio de Janeiro"
+   },
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/82976720",
     "p": 386900,
     "c": "Rio de Janeiro"
    }
@@ -6209,12 +6188,6 @@
    {
     "s": "UsadosBR",
     "u": "https://www.usadosbr.com/carros-e-utilitarios/mercedes-benz/c-300/2-0-eq-boost-hibrido-amg-line/2025-azul-brasilia-distrito-federal-1291",
-    "p": 379990,
-    "c": "Brasília"
-   },
-   {
-    "s": "OLX",
-    "u": "https://df.olx.com.br/vi/1517783888",
     "p": 379990,
     "c": "Brasília"
    }
@@ -6580,6 +6553,12 @@
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/81668557",
     "p": 320000,
     "c": "Fortaleza"
+   },
+   {
+    "s": "OLX",
+    "u": "https://ce.olx.com.br/vi/1549269441",
+    "p": 320000,
+    "c": "Fortaleza"
    }
   ],
   "al": [
@@ -6761,6 +6740,12 @@
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/82899723",
     "p": 369900,
+    "c": "Rio de Janeiro"
+   },
+   {
+    "s": "OLX",
+    "u": "https://rj.olx.com.br/vi/1550801844",
+    "p": 369800,
     "c": "Rio de Janeiro"
    }
   ],
@@ -7545,12 +7530,6 @@
     "u": "https://ba.olx.com.br/vi/1553164735",
     "p": 394900,
     "c": "Salvador"
-   },
-   {
-    "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/82965862",
-    "p": 379900,
-    "c": "Salvador"
    }
   ],
   "al": [
@@ -7940,7 +7919,8 @@
   "al": [],
   "dt": "2026-11-24",
   "id": "c300-263",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-08"
  },
  {
   "ano": 2024,
@@ -8112,7 +8092,7 @@
   "mod": "C 300 AMG Line EQ Boost híbrido",
   "cor": "Preto",
   "banco": "Preto",
-  "preco": 300000,
+  "preco": 289000,
   "km": 9650,
   "cid": "Contagem",
   "uf": "MG",
@@ -8121,7 +8101,7 @@
    {
     "s": "OLX",
     "u": "https://mg.olx.com.br/vi/1551887926",
-    "p": 300000,
+    "p": 289000,
     "c": "Contagem"
    }
   ],
@@ -8133,6 +8113,10 @@
    {
     "d": "2026-12-04",
     "p": 312000
+   },
+   {
+    "d": "2026-12-08",
+    "p": 300000
    }
   ]
  },
@@ -8227,7 +8211,7 @@
   "mod": "C 300 AMG Line EQ Boost híbrido",
   "cor": "Branco",
   "banco": "Caramelo",
-  "preco": 255000,
+  "preco": 245000,
   "km": 48000,
   "cid": "São Paulo",
   "uf": "SP",
@@ -8236,14 +8220,20 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2022/82621484",
-    "p": 255000,
+    "p": 245000,
     "c": "São Paulo"
    }
   ],
   "al": [],
   "dt": "2026-11-24",
   "id": "c300-275",
-  "capa": true
+  "capa": true,
+  "hist": [
+   {
+    "d": "2026-12-08",
+    "p": 255000
+   }
+  ]
  },
  {
   "ano": 2024,
@@ -8426,7 +8416,7 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/82958964",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/82985787",
     "p": 309900,
     "c": "Brasília"
    }
@@ -8460,7 +8450,8 @@
   "al": [],
   "dt": "2026-11-27",
   "id": "c300-284",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-08"
  },
  {
   "ano": 2024,
@@ -8919,6 +8910,12 @@
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/54830483",
     "p": 289900,
     "c": "São Paulo"
+   },
+   {
+    "s": "OLX",
+    "u": "https://sp.olx.com.br/vi/1526152759",
+    "p": 279900,
+    "c": "São Paulo"
    }
   ],
   "al": [
@@ -9214,7 +9211,7 @@
   "mod": "C 300 AMG Line EQ Boost híbrido",
   "cor": "Cinza",
   "banco": "Não aparece",
-  "preco": 259000,
+  "preco": 249000,
   "km": 68000,
   "cid": "Campinas",
   "uf": "SP",
@@ -9223,7 +9220,7 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2022/82946489",
-    "p": 259000,
+    "p": 249000,
     "c": "Campinas"
    }
   ],
@@ -9232,7 +9229,13 @@
   ],
   "dt": "2026-12-06",
   "id": "c300-314",
-  "capa": true
+  "capa": true,
+  "hist": [
+   {
+    "d": "2026-12-08",
+    "p": 259000
+   }
+  ]
  },
  {
   "ano": 2025,
@@ -9283,5 +9286,139 @@
   "dt": "2026-12-06",
   "id": "c300-316",
   "capa": true
+ },
+ {
+  "ano": 2025,
+  "fab": "",
+  "mod": "C 300 AMG Line EQ Boost híbrido",
+  "cor": "Prata",
+  "banco": "Não aparece",
+  "preco": 339000,
+  "km": 12950,
+  "cid": "Belo Horizonte",
+  "uf": "MG",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/82980541",
+    "p": 339000,
+    "c": "Belo Horizonte"
+   }
+  ],
+  "al": [
+   "Com garantia de fábrica (anúncio)"
+  ],
+  "dt": "2026-12-08",
+  "id": "c300-317",
+  "capa": true
+ },
+ {
+  "ano": 2025,
+  "fab": "",
+  "mod": "C 300 AMG Line EQ Boost híbrido",
+  "cor": "Cinza",
+  "banco": "Não aparece",
+  "preco": 329990,
+  "km": 9000,
+  "cid": "Sorocaba",
+  "uf": "SP",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/82973852",
+    "p": 329990,
+    "c": "Sorocaba"
+   },
+   {
+    "s": "OLX",
+    "u": "https://sp.olx.com.br/vi/1559378787",
+    "p": 329990,
+    "c": "Sorocaba"
+   }
+  ],
+  "al": [
+   "Com garantia de fábrica (anúncio)"
+  ],
+  "dt": "2026-12-08",
+  "id": "c300-318",
+  "capa": true
+ },
+ {
+  "ano": 2024,
+  "fab": "",
+  "mod": "C 300 AMG Line EQ Boost híbrido",
+  "cor": "Cinza",
+  "banco": "Não aparece",
+  "preco": 294900,
+  "km": 35000,
+  "cid": "Caxias do Sul",
+  "uf": "RS",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/82971491",
+    "p": 294900,
+    "c": "Caxias do Sul"
+   }
+  ],
+  "al": [
+   "Único dono (anúncio)"
+  ],
+  "dt": "2026-12-08",
+  "id": "c300-319",
+  "capa": true
+ },
+ {
+  "ano": 2022,
+  "fab": "",
+  "mod": "C 300 AMG Line EQ Boost híbrido",
+  "cor": "Azul",
+  "banco": "Não aparece",
+  "preco": 320200,
+  "km": 60000,
+  "cid": "Itu",
+  "uf": "SP",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2022/82974320",
+    "p": 320200,
+    "c": "Itu"
+   }
+  ],
+  "al": [],
+  "dt": "2026-12-08",
+  "id": "c300-320",
+  "capa": true
+ },
+ {
+  "ano": 2025,
+  "fab": "",
+  "mod": "C 300 AMG Line EQ Boost híbrido",
+  "cor": "Branco",
+  "banco": "Não aparece",
+  "preco": 422000,
+  "km": 12000,
+  "cid": "São Paulo",
+  "uf": "SP",
+  "bl": true,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/82990958",
+    "p": 422000,
+    "c": "São Paulo"
+   }
+  ],
+  "al": [
+   "Único dono, com garantia de fábrica (anúncio)"
+  ],
+  "dt": "2026-12-08",
+  "id": "c300-321",
+  "capa": false
  }
 ]
