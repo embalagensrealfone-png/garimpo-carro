@@ -507,7 +507,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Cinza",
   "banco": "Não aparece",
-  "preco": 249990,
+  "preco": 259990,
   "km": 0,
   "cid": "Fortaleza",
   "uf": "CE",
@@ -516,7 +516,7 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/82089880",
-    "p": 249990,
+    "p": 259990,
     "c": "Fortaleza"
    },
    {
@@ -530,7 +530,13 @@
   "dt": "2026-11-30",
   "id": "t9-019",
   "capa": true,
-  "loja": "Caoa Chery Santos Dumont"
+  "loja": "Caoa Chery Santos Dumont",
+  "hist": [
+   {
+    "d": "2026-12-09",
+    "p": 249990
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -1333,5 +1339,30 @@
   "id": "t9-048",
   "capa": true,
   "loja": "Jaragua Veiculos"
+ },
+ {
+  "ano": 2027,
+  "fab": "",
+  "mod": "Tiggo 9 2.0 TGDi AWD",
+  "cor": "Cinza",
+  "banco": "Não aparece",
+  "preco": 254999,
+  "km": 0,
+  "cid": "São Paulo",
+  "uf": "SP",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/83021705",
+    "p": 254999,
+    "c": "São Paulo"
+   }
+  ],
+  "al": [],
+  "dt": "2026-12-09",
+  "id": "t9-049",
+  "capa": true,
+  "loja": "Caoa Chery Moreira Guimarães"
  }
 ]
