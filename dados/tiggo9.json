@@ -370,7 +370,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Cinza",
   "banco": "Não aparece",
-  "preco": 252990,
+  "preco": 259990,
   "km": 0,
   "cid": "Rio de Janeiro",
   "uf": "RJ",
@@ -379,7 +379,7 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/80853325",
-    "p": 252990,
+    "p": 259990,
     "c": "Rio de Janeiro"
    }
   ],
@@ -387,7 +387,13 @@
   "dt": "2026-11-30",
   "id": "t9-014",
   "capa": true,
-  "loja": "Caoa Chery D21 Motors Tijuca"
+  "loja": "Caoa Chery D21 Motors Tijuca",
+  "hist": [
+   {
+    "d": "2026-12-13",
+    "p": 252990
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -1187,7 +1193,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Preto",
   "banco": "Não aparece",
-  "preco": 254990,
+  "preco": 249990,
   "km": 0,
   "cid": "São José",
   "uf": "SC",
@@ -1196,7 +1202,7 @@
    {
     "s": "OLX",
     "u": "https://sc.olx.com.br/vi/1553332394",
-    "p": 254990,
+    "p": 249990,
     "c": "São José"
    }
   ],
@@ -1208,6 +1214,10 @@
    {
     "d": "2026-12-04",
     "p": 249990
+   },
+   {
+    "d": "2026-12-13",
+    "p": 254990
    }
   ]
  },
@@ -1364,5 +1374,61 @@
   "id": "t9-049",
   "capa": true,
   "loja": "Caoa Chery Moreira Guimarães"
+ },
+ {
+  "ano": 2027,
+  "fab": "",
+  "mod": "Tiggo 9 2.0 TGDi AWD",
+  "cor": "Cinza",
+  "banco": "Não aparece",
+  "preco": 223900,
+  "km": 102,
+  "cid": "Nova Iguaçu",
+  "uf": "RJ",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/83092304",
+    "p": 223900,
+    "c": "Nova Iguaçu"
+   },
+   {
+    "s": "OLX",
+    "u": "https://rj.olx.com.br/vi/1560400920",
+    "p": 223900,
+    "c": "Nova Iguaçu"
+   }
+  ],
+  "al": [],
+  "dt": "2026-12-13",
+  "id": "t9-050",
+  "capa": true,
+  "loja": "Seminovos Movida"
+ },
+ {
+  "ano": 2027,
+  "fab": "",
+  "mod": "Tiggo 9 2.0 TGDi AWD",
+  "cor": "Preto",
+  "banco": "Não aparece",
+  "preco": 254990,
+  "km": 0,
+  "cid": "Piracicaba",
+  "uf": "SP",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/83088595",
+    "p": 254990,
+    "c": "Piracicaba"
+   }
+  ],
+  "al": [],
+  "dt": "2026-12-13",
+  "id": "t9-051",
+  "capa": true,
+  "loja": "Caoa Chery"
  }
 ]
