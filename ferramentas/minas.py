@@ -161,7 +161,8 @@ def olx():
             if not a or int(a.group(1)) not in ANOS: continue
             # "Reduziu o preço" mostra o antigo e o atual: o atual é o menor
             precos = [num(p) for p in re.findall(r'R\$\s*([\d.]+)', t)]
-            precos = [p for p in precos if p >= 50000]   # "R$ 25" e outros números soltos do cartão não são preço de carro
+            precos = [p for p in precos if p >= 50000][:2]   # "R$ 25" e outros números soltos do cartão não são preço de carro;
+            # só os 2 primeiros (atual e antigo): em 13/12 um bloco de propaganda com R$ 249.990 grudou no fim de 3 cartões
             ult = [x for x in re.finditer(r'R\$\s*[\d.]+ \| (?!R\$)([^|]+?) \|', t)
                    if not re.match(r'Online|Avalia|Aceita|\d', x.group(1))]
             out.append({'u': f'https://{uf}.olx.com.br/vi/{oid}', 'id': oid, 'ano': int(a.group(1)), 'km': num(a.group(2)),
