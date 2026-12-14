@@ -156,7 +156,9 @@ def olx():
             uf, oid = m.group(1), m.group(2)
             if oid in vistos: continue
             vistos.add(oid); novos += 1
-            t = texto(pedaco)
+            # o último cartão de cada página vem grudado na paginação e numa propaganda
+            # ("Nova Ram Dakota a partir de R$ 249.990"): corta antes disso
+            t = re.split(r'\| (?:Mais anúncios|publicidade|Patrocinado|Página anterior) \|', texto(pedaco))[0]
             a = re.search(titulo, t)
             if not a or int(a.group(1)) not in ANOS: continue
             # "Reduziu o preço" mostra o antigo e o atual: o atual é o menor
