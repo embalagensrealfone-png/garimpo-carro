@@ -5,7 +5,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Branco",
   "banco": "Não aparece",
-  "preco": 349890,
+  "preco": 361890,
   "km": 0,
   "cid": "São Paulo",
   "uf": "SP",
@@ -14,7 +14,7 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/81852280",
-    "p": 349890,
+    "p": 361890,
     "c": "São Paulo"
    }
   ],
@@ -22,7 +22,13 @@
   "dt": "2026-11-30",
   "id": "t9-001",
   "capa": true,
-  "loja": "R1 Blindados"
+  "loja": "R1 Blindados",
+  "hist": [
+   {
+    "d": "2026-12-15",
+    "p": 349890
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -55,7 +61,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Preto",
   "banco": "Não aparece",
-  "preco": 349890,
+  "preco": 359890,
   "km": 0,
   "cid": "São Paulo",
   "uf": "SP",
@@ -64,7 +70,7 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/81852285",
-    "p": 349890,
+    "p": 359890,
     "c": "São Paulo"
    }
   ],
@@ -72,7 +78,13 @@
   "dt": "2026-11-30",
   "id": "t9-003",
   "capa": true,
-  "loja": "R1 Blindados"
+  "loja": "R1 Blindados",
+  "hist": [
+   {
+    "d": "2026-12-15",
+    "p": 349890
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -80,7 +92,7 @@
   "mod": "Tiggo 9 2.0 TGDi AWD",
   "cor": "Cinza",
   "banco": "Não aparece",
-  "preco": 349890,
+  "preco": 363890,
   "km": 0,
   "cid": "São Paulo",
   "uf": "SP",
@@ -89,7 +101,7 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/81852282",
-    "p": 349890,
+    "p": 363890,
     "c": "São Paulo"
    }
   ],
@@ -97,7 +109,13 @@
   "dt": "2026-11-30",
   "id": "t9-004",
   "capa": true,
-  "loja": "R1 Blindados"
+  "loja": "R1 Blindados",
+  "hist": [
+   {
+    "d": "2026-12-15",
+    "p": 349890
+   }
+  ]
  },
  {
   "ano": 2027,
@@ -1394,12 +1412,6 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/83092304",
-    "p": 223900,
-    "c": "Nova Iguaçu"
-   },
-   {
-    "s": "OLX",
-    "u": "https://rj.olx.com.br/vi/1560400920",
     "p": 223900,
     "c": "Nova Iguaçu"
    }
