@@ -4542,35 +4542,24 @@
   "mod": "C 300 AMG Line EQ Boost híbrido",
   "cor": "Cinza fosco",
   "banco": "Preto",
-  "preco": 364990,
-  "km": 2800,
+  "preco": 374700,
+  "km": 2850,
   "cid": "São Paulo",
   "uf": "SP",
   "bl": false,
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/83157755",
-    "p": 364990,
-    "c": "Santos"
-   },
-   {
-    "s": "UsadosBR",
-    "u": "https://www.usadosbr.com/carros-e-utilitarios/mercedes-benz/c-300/2-0-eq-boost-hibrido-amg-line/2025-preto-santos-sao-paulo-1210",
-    "p": 364990,
-    "c": "Santos"
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2023-2024/72228505",
+    "p": 374700,
+    "c": "São Paulo"
    }
   ],
   "al": [],
   "dt": "2026-11-22",
   "id": "c300-146",
   "capa": true,
-  "hist": [
-   {
-    "d": "2026-12-15",
-    "p": 374700
-   }
-  ]
+  "saiu": "2026-12-14"
  },
  {
   "ano": 2025,
@@ -5459,7 +5448,7 @@
   "banco": "Preto",
   "preco": 359790,
   "km": 9400,
-  "cid": "Araras",
+  "cid": "Santo André",
   "uf": "SP",
   "bl": false,
   "links": [
@@ -10226,5 +10215,35 @@
   "dt": "2026-12-15",
   "id": "c300-343",
   "capa": true
+ },
+ {
+  "ano": 2025,
+  "fab": "",
+  "mod": "C 300 AMG Line EQ Boost híbrido",
+  "cor": "Preto",
+  "banco": "",
+  "preco": 364990,
+  "km": 2800,
+  "cid": "Santos",
+  "uf": "SP",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/83157755",
+    "p": 364990,
+    "c": "Santos"
+   },
+   {
+    "s": "UsadosBR",
+    "u": "https://www.usadosbr.com/carros-e-utilitarios/mercedes-benz/c-300/2-0-eq-boost-hibrido-amg-line/2025-preto-santos-sao-paulo-1210",
+    "p": 364990,
+    "c": "Santos"
+   }
+  ],
+  "al": [],
+  "dt": "2026-12-15",
+  "id": "c300-344",
+  "capa": false
  }
 ]

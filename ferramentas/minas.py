@@ -227,6 +227,10 @@ def mesmo_carro(c, a):
     if not (c.get('uf') == a['uf'] and abs(c['ano'] - a['ano']) <= 1 and c['km'] and a['km'] and c['preco'] and a['p']):
         return False
     if abs(c['km'] - a['km']) > 300: return False
+    # cor diferente (Preto x Cinza) = outro carro; "Cinza" x "Cinza fosco" passa (o site nem sempre diz fosco).
+    # Em 15/12 uma preta de Santos com 2.800 km virou a cinza fosco de SP com 2.850 km.
+    cores = {sem_acento(x).split()[0] for x in (c.get('cor'), a.get('cor')) if x and x != 'Não informada'}
+    if len(cores) > 1: return False
     dif = abs(c['preco'] / a['p'] - 1)
     # km redonda (19.000, 24.500) é comum demais: aí só junta se o preço for quase o mesmo
     # (ou mesma km cravada na mesma cidade: o mesmo carro com preço diferente em dois sites)
