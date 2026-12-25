@@ -1468,5 +1468,55 @@
   "id": "t9-052",
   "capa": true,
   "loja": "Trocacarro"
+ },
+ {
+  "ano": 2027,
+  "fab": "",
+  "mod": "Tiggo 9 2.0 TGDi AWD",
+  "cor": "Preto",
+  "banco": "Não aparece",
+  "preco": 254990,
+  "km": 0,
+  "cid": "Itumbiara",
+  "uf": "GO",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/83348735",
+    "p": 254990,
+    "c": "Itumbiara"
+   }
+  ],
+  "al": [],
+  "dt": "2026-12-25",
+  "id": "t9-053",
+  "capa": true,
+  "loja": "Urca Chery"
+ },
+ {
+  "ano": 2027,
+  "fab": "",
+  "mod": "Tiggo 9 2.0 TGDi AWD",
+  "cor": "Branco",
+  "banco": "Não aparece",
+  "preco": 254990,
+  "km": 0,
+  "cid": "Itumbiara",
+  "uf": "GO",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/caoa-chery/tiggo-9/20-tgdi-gasolina-awd-automatico/4-portas/2026-2027/83348744",
+    "p": 254990,
+    "c": "Itumbiara"
+   }
+  ],
+  "al": [],
+  "dt": "2026-12-25",
+  "id": "t9-054",
+  "capa": true,
+  "loja": "Urca Chery"
  }
 ]
