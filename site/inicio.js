@@ -56,6 +56,11 @@
     $('#t9-total').textContent = C.length;
     $('#t9-ufs').textContent = new Set(C.map((c) => c.uf).filter((u) => u && u !== 'Não informado')).size;
   }).catch(() => {});
+  fetch('c200.json', { cache: 'no-cache' }).then((r) => r.json()).then((d) => {
+    const C = d.carros.filter((c) => c.links && c.links.length);
+    $('#c200-total').textContent = C.length;
+    $('#c200-ufs').textContent = new Set(C.map((c) => c.uf).filter((u) => u && u !== 'Não informado')).size;
+  }).catch(() => {});
   fetch('dados.json', { cache: 'no-cache' }).then((r) => r.json()).then((d) => {
     const C = d.carros;
     const n = {
@@ -126,11 +131,13 @@
     opc(bv, bmod.value ? CAT[bm.value][bmod.value] : [], 'Qualquer versão'); bv.disabled = !bmod.value; modo();
   });
   bv.addEventListener('change', modo);
+  ate.addEventListener('change', modo);
 
   // a C 300 AMG Line já está garimpada: em vez de pedir, abre a lista com a peneira pronta
   const ehC300 = () => bm.value === 'Mercedes-Benz' && bmod.value === 'C 300' && (!bv.value || /AMG Line/.test(bv.value));
+  const ehC200 = () => bm.value === 'Mercedes-Benz' && bmod.value === 'C 200' && (!bv.value || /AMG Line/.test(bv.value)) && !(+ate.value && +ate.value < 2022);
   const ehTiggo9 = () => bm.value === 'Caoa Chery' && bmod.value === 'Tiggo' && /^9 2\.0/.test(bv.value);
-  function modo() { botao.textContent = ehC300() ? 'Ver as C 300 já garimpadas' : ehTiggo9() ? 'Ver as Tiggo 9 já garimpadas' : 'Pedir garimpo no WhatsApp'; }
+  function modo() { botao.textContent = ehC300() ? 'Ver as C 300 já garimpadas' : ehC200() ? 'Ver as C 200 já garimpadas' : ehTiggo9() ? 'Ver as Tiggo 9 já garimpadas' : 'Pedir garimpo no WhatsApp'; }
 
   const reais = (el) => +el.value.replace(/\D/g, '') || 0;
   [$('#b-pmin'), $('#b-pmax')].forEach((el) => el.addEventListener('input', () => {
@@ -149,14 +156,14 @@
     if (msg) return;
     const ufs = ufsMarcadas();
 
-    if (ehC300()) {
+    if (ehC300() || ehC200()) {
       const q = new URLSearchParams();
       const lista = [2022, 2023, 2024, 2025].filter((a) => (!a1 || a >= a1) && (!a2 || a <= a2));
       if (lista.length && lista.length < 4) q.set('ano', lista.join(','));
       if (ufs.length) q.set('uf', ufs.join(','));
       if (p1) q.set('pmin', p1);
       if (p2) q.set('preco', p2);
-      location.href = 'c300.html' + (q.toString() ? '#' + q : '');
+      location.href = (ehC300() ? 'c300.html' : 'c200.html') + (q.toString() ? '#' + q : '');
       return;
     }
     if (ehTiggo9()) {

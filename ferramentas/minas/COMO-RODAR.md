@@ -143,3 +143,13 @@ window.MODELO_WM = { busca:'https://www.webmotors.com.br/carros/estoque/caoa-che
 - FIPE fica em `dados/fipe-tiggo9.json` (`zero` = valor 0 km, `anos` = usado). Atualizar todo mês.
 - Página: `site/tiggo9.html`. Dados e eventos: `dados/tiggo9.json` e `dados/minas/tiggo9/`.
 - `alertas.py` ainda só cobre a C 300.
+
+## C 200 (desde 25/12/2026)
+
+Mesmo passo a passo da C 300, com `--modelo c200` antes da ação (`minas.py --modelo c200 coletar`, `juntar`…).
+Rodar a cada "novidade", junto com a C 300 e o Tiggo 9.
+
+- Webmotors: `https://www.webmotors.com.br/carros/estoque/mercedes-benz/c-200/de.2022/ate.2025?tipoveiculo=carros&marca1=mercedes-benz&modelo1=c-200&anode=2022&anoate=2025` (todo o Brasil).
+- De 2022 em diante só existe a AMG Line 1.5 EQ Boost; o ano separa das antigas. FIPE 021468-0 em `dados/fipe-c200.json`.
+- Anúncio só da OLX: abrir e procurar "leilão" na descrição (o robô não lê a descrição).
+- Mobiauto: a página 2 é `/pagina-2`, não `?page=2` (corrigido em 25/12/2026, vale para a C 300 também).

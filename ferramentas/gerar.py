@@ -5,6 +5,7 @@ import json, pathlib, shutil, re, sys
 raiz = pathlib.Path(__file__).resolve().parent.parent
 MODELOS = {
     'c300':   {'dados': 'dados/c300.json',   'fipe': 'dados/fipe.json',        'eventos': 'dados/minas/eventos.json',        'saida': 'site/dados.json'},
+    'c200':   {'dados': 'dados/c200.json',   'fipe': 'dados/fipe-c200.json',   'eventos': 'dados/minas/c200/eventos.json',   'saida': 'site/c200.json'},
     'tiggo9': {'dados': 'dados/tiggo9.json', 'fipe': 'dados/fipe-tiggo9.json', 'eventos': 'dados/minas/tiggo9/eventos.json', 'saida': 'site/tiggo9.json'},
 }
 

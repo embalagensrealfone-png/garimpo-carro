@@ -15,7 +15,15 @@ raiz = pathlib.Path(__file__).resolve().parent.parent
 MODELOS = {
     'c300': {'arq': 'dados/c300.json', 'minas': 'dados/minas', 'id': 'c300', 'mod': 'C 300 AMG Line EQ Boost híbrido',
              'wm': 'https://www.webmotors.com.br/comprar/mercedes-benz/c-300/20-eq-boost-hibrido-amg-line-9g-tronic/4-portas/{}/{}',
-             'coletores': ['usadosbr', 'socarrao', 'mobiauto', 'olx', 'mercadolivre']},
+             'coletores': ['usadosbr', 'socarrao', 'mobiauto', 'olx', 'mercadolivre'], 'slug': 'c-300', 'amg': True,
+             'socarrao': 'https://www.socarrao.com.br/mercedes-benz/c-300?marcas=9.1990'},
+    # C 200 (25/12/2026): de 2022 para cá só existe uma versão, AMG Line 1.5 EQ Boost — o ano já separa das antigas
+    'c200': {'arq': 'dados/c200.json', 'minas': 'dados/minas/c200', 'id': 'c200', 'mod': 'C 200 AMG Line EQ Boost híbrido',
+             'wm': 'https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/{}/{}',
+             'coletores': ['usadosbr', 'socarrao', 'mobiauto', 'olx', 'mercadolivre'], 'slug': 'c-200',
+             'socarrao': 'https://www.socarrao.com.br/mercedes-benz/c-200',
+             'olx': ('https://www.olx.com.br/autos-e-pecas/carros-vans-e-utilitarios/mercedes-benz/c-200?rs=2022&re=2025',
+                     r'C-200 [^|]*? (\d{4}) \| ([\d.]+) km \| (\w+)')},
     # Tiggo 9 a combustão (2.0 TGDi). Em 30/11/2026 só existia 0 km de concessionária: Webmotors (pelo Chrome),
     # OLX e Facebook; Mobiauto, Mercado Livre, UsadosBR, Só Carrão, Chaves na Mão e Napista não tinham nenhum.
     'tiggo9': {'arq': 'dados/tiggo9.json', 'minas': 'dados/minas/tiggo9', 'id': 't9', 'mod': 'Tiggo 9 2.0 TGDi AWD', 'zero': True,
@@ -87,9 +95,9 @@ def texto(s):
 def usadosbr():
     out, vistos = [], set()
     for pag in range(1, 8):
-        s = baixar('https://www.usadosbr.com/carros/br/mercedes-benz/c-300' + (f'?pagina={pag}' if pag > 1 else ''))
+        s = baixar('https://www.usadosbr.com/carros/br/mercedes-benz/' + CFG['slug'] + (f'?pagina={pag}' if pag > 1 else ''))
         achou = 0
-        for m in re.findall(r'/carros-e-utilitarios/mercedes-benz/c-300/[^"#]+', s):
+        for m in re.findall(r'/carros-e-utilitarios/mercedes-benz/' + CFG['slug'] + r'/[^"#]+', s):
             if m in vistos: continue
             vistos.add(m); achou += 1
             t = texto(s[s.find(m):s.find(m) + 8000])
@@ -114,11 +122,11 @@ def fatias(s, padrao, chave_grupo):
 
 
 def socarrao():
-    s = baixar('https://www.socarrao.com.br/mercedes-benz/c-300?marcas=9.1990')
+    s = baixar(CFG['socarrao'])
     out = []
-    for m, pedaco in fatias(s, r'/([a-z]{2})/([a-z-]+)/c-300-/([a-z-]+)/(\d+)', 4):
+    for m, pedaco in fatias(s, r'(?<=href=")/([a-z]{2})/([a-z-]+)/' + CFG['slug'] + r'-?/([a-z-]+)/(\d+)', 4):
         t = texto(pedaco)
-        a = re.search(r'AMG Line[^|]*\| (\d{4}) \| • \| ([\d.]+) km \|.*?\((\w\w)\) ([^|]+?) \| R\$ \| ([\d.]+)', t)
+        a = re.search((r'AMG Line' if CFG.get('amg') else r'C-200 \| ') + r'[^|]*\| (\d{4}) \| • \| ([\d.]+) km \|.*?\((\w\w)\) ([^|]+?) \| R\$ \| ([\d.]+)', t)
         if not a or int(a.group(1)) not in ANOS: continue
         out.append({'u': 'https://www.socarrao.com.br' + m.group(0), 'ano': int(a.group(1)), 'km': num(a.group(2)),
                     'uf': a.group(3).upper(), 'cid': a.group(4).strip(), 'p': num(a.group(5)), 'cor': cor_ok(m.group(3))})
@@ -126,19 +134,22 @@ def socarrao():
 
 
 def mobiauto():
-    out = []
+    # a página 2 em diante é /pagina-2: com ?page=2 o site devolve a 1ª de novo (até 25/12/2026 só os 24 primeiros eram lidos)
+    out, vistos = [], set()
     for pag in range(1, 10):
-        s = baixar('https://www.mobiauto.com.br/comprar/carros/brasil/mercedes-benz/c-300' + (f'?page={pag}' if pag > 1 else ''))
+        s = baixar('https://www.mobiauto.com.br/comprar/carros/brasil/mercedes-benz/' + CFG['slug'] + (f'/pagina-{pag}' if pag > 1 else ''))
         j = json.loads(re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', s, re.S).group(1))
         res = j['props']['pageProps']['deals']['results']
         if not res: break
         for d in res:
+            if d['id'] in vistos: continue
+            vistos.add(d['id'])
             tr = d.get('trim') or {}
             nome = json.dumps(tr, ensure_ascii=False)
             ano = (tr.get('model') or {}).get('year')
-            if 'AMG' not in nome.upper() or not ano or int(ano) not in ANOS: continue
+            if (CFG.get('amg') and 'AMG' not in nome.upper()) or not ano or int(ano) not in ANOS: continue
             dl = (d.get('dealer') or {}).get('location') or {}
-            out.append({'u': f"https://www.mobiauto.com.br/comprar/carros/x/mercedes-benz/c-300/{ano}/x/detalhes/{d['id']}",
+            out.append({'u': f"https://www.mobiauto.com.br/comprar/carros/x/mercedes-benz/{CFG['slug']}/{ano}/x/detalhes/{d['id']}",
                         'id': str(d['id']), 'ano': int(ano), 'km': d.get('km') or 0, 'p': d.get('price') or 0,
                         'cid': dl.get('city') or '', 'uf': (dl.get('state') or '').upper(), 'cor': cor_ok(d.get('color', ''))})
         if len(res) < 24: break
@@ -428,7 +439,7 @@ def juntar():
             # não bateu pelos números: confere a foto contra os carros parecidos (reanúncio com outro preço)
             detalhes(site, a)
             if a.get('img'):
-                foto = COLETA / f"foto-{chave(site, a['u'])}.jpg"
+                foto = COLETA / f"foto-{re.sub(r'[^0-9A-Za-z-]+', '-', chave(site, a['u']))[-60:]}.jpg"
                 try:
                     capa('tmp', a['img'], foto)
                     alvo = reanuncio(ativos + voltaram, a, assinatura(foto))
