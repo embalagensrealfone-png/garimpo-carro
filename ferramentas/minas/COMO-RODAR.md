@@ -153,3 +153,5 @@ Rodar a cada "novidade", junto com a C 300 e o Tiggo 9.
 - De 2022 em diante só existe a AMG Line 1.5 EQ Boost; o ano separa das antigas. FIPE 021468-0 em `dados/fipe-c200.json`.
 - Anúncio só da OLX: abrir e procurar "leilão" na descrição (o robô não lê a descrição).
 - Mobiauto: a página 2 é `/pagina-2`, não `?page=2` (corrigido em 25/12/2026, vale para a C 300 também).
+- Banco: ler nas fotos de TODO carro novo, não só dos cinzas (o robô grava "Não aparece" sem ter olhado). "Não aparece" só quando o anúncio inteiro foi visto e não tem foto do banco; se não deu para ver a galeria, gravar "Não conferido".
+- Fotos do Webmotors: a página carrega só as primeiras; as internas aparecem ao clicar na foto. Abrir poucos anúncios por vez: em 25/12/2026, com muitos seguidos, o site pediu verificação de humano. Nunca clicar por script no carrossel de recomendados (abre aba).
