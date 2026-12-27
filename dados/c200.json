@@ -728,7 +728,7 @@
   "fab": "",
   "mod": "C 200 AMG Line EQ Boost híbrido",
   "cor": "Cinza",
-  "banco": "Não conferido",
+  "banco": "Bege",
   "preco": 235000,
   "km": 45000,
   "cid": "São Paulo",
@@ -1700,7 +1700,7 @@
   "fab": "",
   "mod": "C 200 AMG Line EQ Boost híbrido",
   "cor": "Cinza",
-  "banco": "Não conferido",
+  "banco": "Caramelo",
   "preco": 279900,
   "km": 25300,
   "cid": "São Paulo",
@@ -1711,12 +1711,6 @@
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2022/83033664",
     "p": 279900,
-    "c": "São Paulo"
-   },
-   {
-    "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2021-2022/82657991",
-    "p": 284900,
     "c": "São Paulo"
    }
   ],
@@ -2308,7 +2302,7 @@
   "fab": "",
   "mod": "C 200 AMG Line EQ Boost híbrido",
   "cor": "Cinza",
-  "banco": "Não conferido",
+  "banco": "Bege",
   "preco": 309000,
   "km": 3238,
   "cid": "Campinas",
@@ -3410,7 +3404,7 @@
   "fab": "",
   "mod": "C 200 AMG Line EQ Boost híbrido",
   "cor": "Cinza",
-  "banco": "Não conferido",
+  "banco": "Caramelo",
   "preco": 284990,
   "km": 25025,
   "cid": "Ribeirão Preto",
@@ -6178,5 +6172,29 @@
   "dt": "2026-12-25",
   "id": "c200-221",
   "capa": false
+ },
+ {
+  "ano": 2022,
+  "fab": "",
+  "mod": "C 200 AMG Line EQ Boost híbrido",
+  "cor": "Cinza",
+  "banco": "Caramelo",
+  "preco": 284900,
+  "km": 25000,
+  "cid": "São Paulo",
+  "uf": "SP",
+  "bl": true,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2021-2022/82657991",
+    "p": 284900,
+    "c": "São Paulo"
+   }
+  ],
+  "al": [],
+  "dt": "2026-12-25",
+  "id": "c200-222",
+  "capa": true
  }
 ]
