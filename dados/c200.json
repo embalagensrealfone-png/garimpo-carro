@@ -126,6 +126,12 @@
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2022-2023/83190080",
     "p": 255000,
     "c": "Belo Horizonte"
+   },
+   {
+    "s": "OLX",
+    "u": "https://mg.olx.com.br/vi/1556587874",
+    "p": 255000,
+    "c": "Belo Horizonte"
    }
   ],
   "al": [
@@ -958,7 +964,7 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2022/83402338",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2021-2022/83456656",
     "p": 225900,
     "c": "Brasília"
    }
@@ -988,7 +994,7 @@
    },
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/83410432",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/83456432",
     "p": 269990,
     "c": "Ribeirão Preto"
    }
@@ -1012,7 +1018,7 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/83402325",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/83456650",
     "p": 279490,
     "c": "Brasília"
    }
@@ -1036,7 +1042,7 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/83402335",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2023-2024/83456659",
     "p": 259900,
     "c": "Brasília"
    }
@@ -1334,7 +1340,7 @@
   "mod": "C 200 AMG Line EQ Boost híbrido",
   "cor": "Cinza",
   "banco": "Preto",
-  "preco": 269990,
+  "preco": 274990,
   "km": 27997,
   "cid": "São Paulo",
   "uf": "SP",
@@ -1348,8 +1354,8 @@
    },
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/83390275",
-    "p": 269990,
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/83449593",
+    "p": 274990,
     "c": "São Paulo"
    }
   ],
@@ -1361,6 +1367,10 @@
    {
     "d": "2026-12-28",
     "p": 271990
+   },
+   {
+    "d": "2026-12-31",
+    "p": 269990
    }
   ]
  },
@@ -1524,7 +1534,7 @@
   "links": [
    {
     "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2023/83399788",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2022-2023/83425049",
     "p": 239990,
     "c": "São Paulo"
    }
@@ -1573,14 +1583,14 @@
   "bl": false,
   "links": [
    {
-    "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2022/81567388",
+    "s": "OLX",
+    "u": "https://pe.olx.com.br/vi/1547579703",
     "p": 229990,
     "c": "Recife"
    },
    {
-    "s": "OLX",
-    "u": "https://pe.olx.com.br/vi/1547579703",
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2022/81567388",
     "p": 229990,
     "c": "Recife"
    }
@@ -1588,7 +1598,8 @@
   "al": [],
   "dt": "2026-12-25",
   "id": "c200-054",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-31"
  },
  {
   "ano": 2024,
@@ -1870,6 +1881,12 @@
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2021-2022/81138049",
     "p": 290000,
     "c": "São Paulo"
+   },
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2021-2022/83442913",
+    "p": 299000,
+    "c": "São Paulo"
    }
   ],
   "al": [],
@@ -1892,12 +1909,6 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2022/78400690",
-    "p": 229900,
-    "c": "Caxias do Sul"
-   },
-   {
-    "s": "OLX",
-    "u": "https://rs.olx.com.br/vi/1527793254",
     "p": 229900,
     "c": "Caxias do Sul"
    },
@@ -2446,14 +2457,14 @@
   "bl": false,
   "links": [
    {
-    "s": "Webmotors",
-    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024-2025/83311592",
+    "s": "OLX",
+    "u": "https://mg.olx.com.br/vi/1561995187",
     "p": 302900,
     "c": "Belo Horizonte"
    },
    {
-    "s": "OLX",
-    "u": "https://mg.olx.com.br/vi/1561995187",
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024-2025/83418404",
     "p": 302900,
     "c": "Belo Horizonte"
    }
@@ -2541,7 +2552,8 @@
   "al": [],
   "dt": "2026-12-25",
   "id": "c200-086",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-31"
  },
  {
   "ano": 2024,
@@ -3221,7 +3233,8 @@
   ],
   "dt": "2026-12-25",
   "id": "c200-110",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-31"
  },
  {
   "ano": 2024,
@@ -3562,7 +3575,7 @@
   "mod": "C 200 AMG Line EQ Boost híbrido",
   "cor": "Preto",
   "banco": "Bege",
-  "preco": 309990,
+  "preco": 299990,
   "km": 19986,
   "cid": "Curitiba",
   "uf": "PR",
@@ -3571,14 +3584,20 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024-2025/71541583",
-    "p": 309990,
+    "p": 299990,
     "c": "Curitiba"
    }
   ],
   "al": [],
   "dt": "2026-12-25",
   "id": "c200-123",
-  "capa": true
+  "capa": true,
+  "hist": [
+   {
+    "d": "2026-12-31",
+    "p": 309990
+   }
+  ]
  },
  {
   "ano": 2024,
@@ -3624,7 +3643,7 @@
   "mod": "C 200 AMG Line EQ Boost híbrido",
   "cor": "Preto",
   "banco": "Preto",
-  "preco": 299990,
+  "preco": 297990,
   "km": 4000,
   "cid": "Sorocaba",
   "uf": "SP",
@@ -3633,7 +3652,7 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/82263589",
-    "p": 299990,
+    "p": 297990,
     "c": "Sorocaba"
    },
    {
@@ -3648,7 +3667,13 @@
   ],
   "dt": "2026-12-25",
   "id": "c200-125",
-  "capa": true
+  "capa": true,
+  "hist": [
+   {
+    "d": "2026-12-31",
+    "p": 299990
+   }
+  ]
  },
  {
   "ano": 2022,
@@ -3726,6 +3751,12 @@
     "s": "OLX",
     "u": "https://sp.olx.com.br/vi/1560959261",
     "p": 232900,
+    "c": "Sorocaba"
+   },
+   {
+    "s": "OLX",
+    "u": "https://sp.olx.com.br/vi/1564421687",
+    "p": 238900,
     "c": "Sorocaba"
    }
   ],
@@ -3923,7 +3954,8 @@
   "al": [],
   "dt": "2026-12-25",
   "id": "c200-134",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-31"
  },
  {
   "ano": 2024,
@@ -4002,6 +4034,12 @@
    {
     "s": "UsadosBR",
     "u": "https://www.usadosbr.com/carros-e-utilitarios/mercedes-benz/c-200/1-5-eq-boost-hibrido/2022-prata-goiania-goias-9162",
+    "p": 219900,
+    "c": "Goiânia"
+   },
+   {
+    "s": "OLX",
+    "u": "https://go.olx.com.br/vi/1538216821",
     "p": 219900,
     "c": "Goiânia"
    }
@@ -4227,7 +4265,8 @@
   ],
   "dt": "2026-12-25",
   "id": "c200-145",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-31"
  },
  {
   "ano": 2024,
@@ -4561,7 +4600,7 @@
   "mod": "C 200 AMG Line EQ Boost híbrido",
   "cor": "Azul",
   "banco": "Bege",
-  "preco": 209900,
+  "preco": 199990,
   "km": 61100,
   "cid": "Ribeirão Preto",
   "uf": "SP",
@@ -4570,7 +4609,7 @@
    {
     "s": "Webmotors",
     "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2022/82853003",
-    "p": 209900,
+    "p": 199990,
     "c": "Ribeirão Preto"
    },
    {
@@ -4585,7 +4624,13 @@
   ],
   "dt": "2026-12-25",
   "id": "c200-157",
-  "capa": true
+  "capa": true,
+  "hist": [
+   {
+    "d": "2026-12-31",
+    "p": 209900
+   }
+  ]
  },
  {
   "ano": 2025,
@@ -4744,7 +4789,8 @@
   "al": [],
   "dt": "2026-12-25",
   "id": "c200-163",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-31"
  },
  {
   "ano": 2025,
@@ -4898,7 +4944,8 @@
   "al": [],
   "dt": "2026-12-25",
   "id": "c200-169",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-31"
  },
  {
   "ano": 2025,
@@ -5760,7 +5807,8 @@
   "al": [],
   "dt": "2026-12-25",
   "id": "c200-204",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-31"
  },
  {
   "ano": 2022,
@@ -5784,7 +5832,8 @@
   "al": [],
   "dt": "2026-12-25",
   "id": "c200-205",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-31"
  },
  {
   "ano": 2025,
@@ -5808,7 +5857,8 @@
   "al": [],
   "dt": "2026-12-25",
   "id": "c200-206",
-  "capa": true
+  "capa": true,
+  "saiu": "2026-12-31"
  },
  {
   "ano": 2022,
@@ -6245,11 +6295,145 @@
     "u": "https://rs.olx.com.br/vi/1564301795",
     "p": 267900,
     "c": "Porto Alegre"
+   },
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2023-2024/83426006",
+    "p": 267900,
+    "c": "Porto Alegre"
    }
   ],
   "al": [],
   "dt": "2026-12-28",
   "id": "c200-226",
+  "capa": true
+ },
+ {
+  "ano": 2024,
+  "fab": "",
+  "mod": "C 200 AMG Line EQ Boost híbrido",
+  "cor": "Cinza",
+  "banco": "Caramelo",
+  "preco": 271900,
+  "km": 22000,
+  "cid": "Sorocaba",
+  "uf": "SP",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024/83437676",
+    "p": 271900,
+    "c": "Sorocaba"
+   }
+  ],
+  "al": [
+   "Com garantia de fábrica (anúncio)"
+  ],
+  "dt": "2026-12-31",
+  "id": "c200-227",
+  "capa": true,
+  "loja": "Felipe"
+ },
+ {
+  "ano": 2025,
+  "fab": "",
+  "mod": "C 200 AMG Line EQ Boost híbrido",
+  "cor": "Cinza",
+  "banco": "Caramelo",
+  "preco": 299990,
+  "km": 8454,
+  "cid": "Curitiba",
+  "uf": "PR",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2025/83448810",
+    "p": 299990,
+    "c": "Curitiba"
+   }
+  ],
+  "al": [
+   "Único dono, com garantia de fábrica (anúncio)"
+  ],
+  "dt": "2026-12-31",
+  "id": "c200-228",
+  "capa": true,
+  "loja": "Divesa Seminovos"
+ },
+ {
+  "ano": 2025,
+  "fab": "",
+  "mod": "C 200 AMG Line EQ Boost híbrido",
+  "cor": "Preto",
+  "banco": "Caramelo",
+  "preco": 279980,
+  "km": 29800,
+  "cid": "Ribeirão Preto",
+  "uf": "SP",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024-2025/83439496",
+    "p": 279980,
+    "c": "Ribeirão Preto"
+   }
+  ],
+  "al": [],
+  "dt": "2026-12-31",
+  "id": "c200-229",
+  "capa": true,
+  "loja": "Europar"
+ },
+ {
+  "ano": 2025,
+  "fab": "",
+  "mod": "C 200 AMG Line EQ Boost híbrido",
+  "cor": "Azul",
+  "banco": "Preto",
+  "preco": 272900,
+  "km": 31171,
+  "cid": "Maceió",
+  "uf": "AL",
+  "bl": false,
+  "links": [
+   {
+    "s": "Webmotors",
+    "u": "https://www.webmotors.com.br/comprar/mercedes-benz/c-200/15-eq-boost-hibrido-amg-line-9g-tronic/4-portas/2024-2025/83429041",
+    "p": 272900,
+    "c": "Maceió"
+   }
+  ],
+  "al": [],
+  "dt": "2026-12-31",
+  "id": "c200-230",
+  "capa": true,
+  "loja": "Haus"
+ },
+ {
+  "ano": 2025,
+  "fab": "",
+  "mod": "C 200 AMG Line EQ Boost híbrido",
+  "cor": "Branco",
+  "banco": "Preto",
+  "preco": 260740,
+  "km": 3000,
+  "cid": "Uberlândia",
+  "uf": "MG",
+  "bl": false,
+  "links": [
+   {
+    "s": "OLX",
+    "u": "https://mg.olx.com.br/vi/1564590598",
+    "p": 260740,
+    "c": "Uberlândia"
+   }
+  ],
+  "al": [],
+  "dt": "2026-12-31",
+  "id": "c200-231",
   "capa": true
  }
 ]
